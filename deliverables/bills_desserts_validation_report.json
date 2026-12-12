@@ -1,0 +1,363 @@
+{
+  "database": "bills_desserts_database.json",
+  "validated_on": "2026-12-11T23:18:58Z",
+  "overall_status": "pass",
+  "summary": {
+    "checks": 41,
+    "passed": 41,
+    "warnings": 0,
+    "failed": 0
+  },
+  "totals": {
+    "desserts": 55,
+    "by_record_type": {
+      "core_dessert": 17,
+      "additional_dessert": 23,
+      "section_variant": 3,
+      "delivery_variant": 3,
+      "legacy_pdf": 7,
+      "name_only": 2
+    },
+    "components": 37,
+    "excluded_sweet_items": 29,
+    "desserts_with_official_allergens": 25,
+    "allergens_unconfirmed": 9,
+    "no_published_allergens": 21,
+    "pages_reviewed": 26,
+    "head_chef_topics": 15
+  },
+  "checks": [
+    {
+      "id": "S01",
+      "name": "master JSON parses as strict UTF-8 JSON",
+      "status": "pass",
+      "detail": "bills_desserts_database.json — 1037992 bytes",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "S02",
+      "name": "top-level keys present",
+      "status": "pass",
+      "detail": "23 document-level keys checked",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "S03",
+      "name": "dessert ids unique and sequential (DESSERT-001 … N)",
+      "status": "pass",
+      "detail": "55 dessert records",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "S04",
+      "name": "component ids unique and sequential (COMP-001 … N)",
+      "status": "pass",
+      "detail": "37 component records",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "S05",
+      "name": "appendix ids unique and sequential (SWEET-001 … N)",
+      "status": "pass",
+      "detail": "29 excluded sweet items",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "S06",
+      "name": "every record has the required fields (incl. source.url, page_reference, verification_status)",
+      "status": "pass",
+      "detail": "28 required keys per dessert checked",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "S07",
+      "name": "every null field is listed in missing_fields and vice versa (consistent 'Not specified in source')",
+      "status": "pass",
+      "detail": "fields tracked: description, ingredients, components, garnishes, allergens, dietary_information, preparation, cooking_instructions, plating_instructions, presentation_standards, serving_temperature, storage_requirements, portion_size, price, special_service_instructions",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "S08",
+      "name": "record types valid, parents / components / related desserts all resolve, ingredient lines consistent, every record has source evidence",
+      "status": "pass",
+      "detail": "core=17 additional=23 section_variant=3 delivery_variant=3 legacy_pdf=7 name_only=2",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "S09",
+      "name": "exactly 17 core desserts, each sourced from the 'DESSERTS SPECS' page (page 5)",
+      "status": "pass",
+      "detail": "the page-5 dessert list has 17 galleries",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "S10",
+      "name": "totals match the record lists",
+      "status": "pass",
+      "detail": "total_desserts=55 total_components=37",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "S11",
+      "name": "no duplicate dessert names and no dessert name reused in the excluded-sweets appendix",
+      "status": "pass",
+      "detail": "compared case/punctuation-insensitive",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "S12",
+      "name": "every record has a source url, page reference and verification status; urls use the source hosts only",
+      "status": "pass",
+      "detail": "allowed hosts: view.pagetiger.com, bills-restaurants.pagetiger.com, viewthe.menu",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "S13",
+      "name": "allergen rules: labels only from high-confidence official matches (per menu item when they differ); null otherwise with a status and note",
+      "status": "pass",
+      "detail": "44 official menu entries (35 high-confidence) on 34 desserts",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "S14",
+      "name": "serving temperature, price and dish storage are null everywhere (never stated in the source)",
+      "status": "pass",
+      "detail": "55 desserts, 37 components",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "S15",
+      "name": "all training advice is labelled AI-generated / not official; QC items carry a valid basis",
+      "status": "pass",
+      "detail": "273 QC items: 221 from the spec sheet, 52 suggested good practice",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "S16",
+      "name": "26 pages reviewed; every record is listed under each page where its sheet is filed",
+      "status": "pass",
+      "detail": "pages with dessert content: 1, 5, 6, 9, 10, 11, 12, 13, 15, 16, 18, 19, 20, 22, 23, 24, 26",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "S17",
+      "name": "head-chef confirmation list complete (ids sequential, records resolve, allergen gaps all listed)",
+      "status": "pass",
+      "detail": "15 topics, 92 record mentions",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "S18",
+      "name": "appendix statuses valid with a reason; flags, unresolved references, menus and no-spec items resolve to records",
+      "status": "pass",
+      "detail": "29 appendix items, 242 flags, 9 unresolved references, 24 menus",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "S19",
+      "name": "component usage lists recomputed from the dessert records (directly or through another component)",
+      "status": "pass",
+      "detail": "29 components used by at least one dessert; not referenced by any dessert spec: COMP-002, COMP-003, COMP-007, COMP-011, COMP-016, COMP-031, COMP-032, COMP-033",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "S20",
+      "name": "conventions and extraction date recorded",
+      "status": "pass",
+      "detail": "last_extracted 2026-12-11, schema 1.0",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "C01",
+      "name": "every transcribed sheet is referenced by at least one record (nothing transcribed was dropped)",
+      "status": "pass",
+      "detail": "131 transcript blocks in 8 files; 131 referenced",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "C02",
+      "name": "every record marked as transcribed from a sheet image has a transcript block for that image",
+      "status": "pass",
+      "detail": "records read from PDF text only (legacy_pdf, name_only) have no sheet image by definition",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "C03",
+      "name": "every downloaded spec image is either used by a record or explicitly classified as reviewed-not-a-dessert",
+      "status": "pass",
+      "detail": "265 images: 138 used by records, 127 reviewed and classified as not a dessert",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "C04",
+      "name": "every spec image file on disk is accounted for (referenced, classified, or listed as an extra reviewed sheet)",
+      "status": "pass",
+      "detail": "269 image files on disk; 4 extra sheets read during the re-check (all breakfast items)",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "C05",
+      "name": "every gallery button of the document whose label or title contains a sweet/dessert word is referenced or classified",
+      "status": "pass",
+      "detail": "510 gallery buttons on 26 pages; 173 match a sweet/dessert word: 87 referenced by records, 86 classified as not a dessert",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "C06",
+      "name": "buffet quantity / layout slides are attached to the dessert records they portion",
+      "status": "pass",
+      "detail": "p01 g322930 #12 -> DESSERT-055; p01 g322930 #14 -> DESSERT-055; p24 g323386 #02 -> DESSERT-012, DESSERT-050; p24 g323386 #06 -> DESSERT-012, DESSERT-050",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "T01",
+      "name": "every verbatim string in the database (ingredients, crockery, method, captions, batch cards, garnish-guide lists) appears in its transcript or PDF text",
+      "status": "pass",
+      "detail": "1059 strings checked (caption=86, cooking_instructions=5, crockery=142, garnish guide=29, group=2, group ingredient=9, ingredient=391, mep=21, method=114, must_do=47, notes=18, option heading as printed=4, packaging=10, preparation_steps=129, red_instructions=2, steps=5, storage_re); 0 matched line-by-line across a line break, 5 as a line the PDF text layer splits between columns, the rest as whole strings",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "T02",
+      "name": "for batch cards printed as a quantity table, the 1x ingredient list equals the table's 1x column (the table itself is kept verbatim)",
+      "status": "pass",
+      "detail": "table-based cards: COMP-001, COMP-012",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "T03",
+      "name": "every ingredient line printed on a transcribed sheet appears in the record that owns the sheet (nothing dropped)",
+      "status": "pass",
+      "detail": "469 transcript ingredient lines checked; 33 heading / MUST DO / yield lines and non-dessert panels of a shared sheet excluded; every remaining line is in its record and the line counts agree",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "T04",
+      "name": "every method step and photo caption written in a transcript appears verbatim in the record that owns the sheet (no step dropped, no wording silently corrected)",
+      "status": "pass",
+      "detail": "489 method / caption lines checked on 128 transcript blocks (transcriber notes excluded); all found in the records",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "A01",
+      "name": "every allergen entry re-read from the saved official Allergen Checker pages with an independent parser (name, labels, kcal, description)",
+      "status": "pass",
+      "detail": "53 menu entries re-checked against 6 saved menu pages",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "A02",
+      "name": "on every saved menu, the label ids printed in the page equal the labels parsed from its text",
+      "status": "pass",
+      "detail": "788 menu items on 13 menus; icon badge ids that have no text definition (so no label to compare): 78, 79, 80, 82",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "A03",
+      "name": "the database lists exactly the allergen menus that were saved",
+      "status": "pass",
+      "detail": "13 menus listed in the database",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "E01",
+      "name": "SQL export files exist, are valid UTF-8 and have the expected layout (schema statements; data file = INSERT statements only, one transaction, parents before children)",
+      "status": "pass",
+      "detail": "bills_desserts_schema.sql: 22 CREATE TABLE statements; bills_desserts_data.sql: 1385682 bytes, 2350 INSERT statements in 22 table blocks",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "E02",
+      "name": "the SQL data file equals the master JSON (every value of every row of every table compared)",
+      "status": "pass",
+      "detail": "2350 rows in 22 tables",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "E03",
+      "name": "SQL export loads with foreign keys enforced: no orphan rows, database integrity ok",
+      "status": "pass",
+      "detail": "2350 rows re-inserted with bound parameters into a fresh database, in data-file order",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "E04",
+      "name": "SQL relationship rules: one parent per ingredient / step / reference row, allergen labels only for confirmed matches, QC basis consistent, every dessert has its detail rows, no invented price / temperature",
+      "status": "pass",
+      "detail": "13 fixed queries; 24 desserts carry official allergen rows; confirmed with no allergen listed, so no rows: DESSERT-023",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "E05",
+      "name": "the schema file creates exactly the tables and indexes the data was loaded with",
+      "status": "pass",
+      "detail": "22 tables + 9 indexes compared statement by statement",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "E06",
+      "name": "CSV export holds every dessert in the same order as the JSON, with no blank or null-looking cell",
+      "status": "pass",
+      "detail": "55 rows x 51 columns",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "E07",
+      "name": "XLSX export holds every dessert (sheet 'Desserts', identical to the CSV) and every other table in full, with no empty cell",
+      "status": "pass",
+      "detail": "Desserts 55 rows x 51 columns; other sheets (data rows): Components=37, Allergen menu items=53, Excluded sweet items=29, Pages reviewed=26, Head-chef confirmations=15, Column glossary=129, Read me=15",
+      "problem_count": 0,
+      "problems": []
+    },
+    {
+      "id": "E08",
+      "name": "the manual, quick reference sheets, assessment and answer key exist, are not older than the JSON, and list every dessert, batch sheet and head-chef question; the question paper (and its JSON) give no answer away and every question has an answer",
+      "status": "pass",
+      "detail": "manual: 55 dessert sections, 37 component cards, 15 head-chef questions; quick reference: every dessert at least twice, every batch sheet at least once; assessment and key: 20 questions each, all answered",
+      "problem_count": 0,
+      "problems": []
+    }
+  ],
+  "notes": [
+    "The SQL data file is verified by parsing it as data and re-inserting every row with bound parameters into a fresh database; loading the text files in a SQLite shell is a separate step (see the data dictionary).",
+    "Verbatim text is verified against the transcripts of the spec-sheet images. The transcripts were typed from the images and spot-checked against them; photos are described as visual observation only."
+  ]
+}

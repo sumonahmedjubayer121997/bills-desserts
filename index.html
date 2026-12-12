@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F6F2EA" id="meta-theme-color">
+  <title>Bill's Desserts — Kitchen Reference</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="assets/tokens.css">
+  <link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#app-main">Skip to content</a>
+
+  <header class="topbar" role="banner">
+    <div class="topbar-inner">
+      <div class="topbar-brand-row">
+        <a href="#/" class="site-title">Bill's Desserts</a>
+        <div class="topbar-utilities">
+          <button type="button" id="wake-toggle" class="util-btn" aria-pressed="false" hidden title="Keep screen awake while on the pass">
+            <span id="wake-label">Keep awake</span>
+          </button>
+          <button type="button" id="theme-toggle" class="util-btn" aria-pressed="false" title="Switch between paper and low-light pass theme">
+            <span id="theme-label">Dim pass</span>
+          </button>
+        </div>
+      </div>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#/" class="nav-link" data-nav="library">Desserts</a>
+        <a href="#/batches" class="nav-link" data-nav="batches">Batches</a>
+        <a href="#/questions" class="nav-link" data-nav="questions">Questions</a>
+        <a href="#/training" class="nav-link" data-nav="training">Training</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app-main" class="page-wrap" tabindex="-1">
+    <p class="loading-line">Loading specification database…</p>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <span id="footer-source-line">Source: deliverables/bills_desserts_database.json</span>
+      <span id="footer-offline-status">Internal kitchen training reference · Press / to search</span>
+    </div>
+  </footer>
+
+  <!-- Active step timer strip (only visible while a kitchen timer is running) -->
+  <aside id="timer-dock" class="timer-dock" aria-label="Active kitchen timers" hidden></aside>
+
+  <!-- Batch drawer (opens from "See batch" without changing URL or scroll position) -->
+  <div id="drawer-scrim" class="scrim" hidden></div>
+  <aside
+    id="batch-drawer"
+    class="batch-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawer-heading"
+    hidden
+  >
+    <header class="drawer-bar">
+      <div class="drawer-bar-start">
+        <button type="button" id="drawer-back" class="bar-btn" hidden>
+          <span data-lucide="chevron-left"></span>
+          <span>Back</span>
+        </button>
+        <span id="drawer-heading" class="drawer-bar-title">Batch sheet</span>
+      </div>
+      <div class="drawer-bar-end">
+        <a id="drawer-page-link" href="#/batches" class="text-link drawer-open-page">Open as page</a>
+        <button type="button" id="drawer-close" class="bar-btn" aria-label="Close batch sheet">
+          <span data-lucide="x"></span>
+          <span>Close</span>
+        </button>
+      </div>
+    </header>
+    <div id="drawer-content" class="drawer-scroll" tabindex="-1"></div>
+  </aside>
+
+  <!-- Full-screen spec sheet viewer -->
+  <div
+    id="photo-viewer"
+    class="photo-viewer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="viewer-title"
+    hidden
+  >
+    <header class="viewer-bar">
+      <div class="viewer-meta">
+        <span id="viewer-title" class="viewer-title">Spec sheet</span>
+        <span id="viewer-count" class="viewer-count"></span>
+      </div>
+      <div class="viewer-actions">
+        <button type="button" id="viewer-prev" class="bar-btn bar-btn--inv" hidden>Previous</button>
+        <button type="button" id="viewer-next" class="bar-btn bar-btn--inv" hidden>Next</button>
+        <button type="button" id="viewer-zoom" class="bar-btn bar-btn--inv" aria-pressed="false">
+          <span data-lucide="zoom-in"></span>
+          <span id="viewer-zoom-text">Zoom</span>
+        </button>
+        <button type="button" id="viewer-close" class="bar-btn bar-btn--inv">
+          <span data-lucide="x"></span>
+          <span>Close</span>
+        </button>
+      </div>
+    </header>
+    <div id="viewer-stage" class="viewer-stage">
+      <img id="viewer-img" src="" alt="">
+    </div>
+  </div>
+
+  <script src="assets/icons.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

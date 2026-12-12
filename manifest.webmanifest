@@ -1,0 +1,18 @@
+{
+  "name": "Bill's Desserts — Kitchen Reference",
+  "short_name": "Bill's Desserts",
+  "description": "Operational dessert and batch specification binder for Bill's kitchen staff.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F6F2EA",
+  "theme_color": "#F6F2EA",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' fill='%23F6F2EA'/%3E%3Crect x='16' y='16' width='160' height='160' fill='none' stroke='%231F1D1A' stroke-width='4'/%3E%3Ctext x='96' y='118' font-family='Georgia,serif' font-size='78' font-weight='600' text-anchor='middle' fill='%231F1D1A'%3EB%3C/text%3E%3Cline x1='52' y1='138' x2='140' y2='138' stroke='%23A8481F' stroke-width='6'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

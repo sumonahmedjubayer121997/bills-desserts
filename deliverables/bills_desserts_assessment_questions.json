@@ -1,0 +1,352 @@
+{
+  "title": "Bill's Restaurants — Dessert Training — New Starter Assessment",
+  "purpose": "Internal training use only. Questions only — the answers are in bills_desserts_assessment_answer_key.json.",
+  "generated_from": "bills_desserts_database.json",
+  "source_document": "Digital Food Specs - 2026 - XMAS 26",
+  "total_marks": 40,
+  "marks_per_question": 2,
+  "suggested_pass_mark": {
+    "marks": 32,
+    "basis": "training advice - not an official rule; the head chef sets the pass mark"
+  },
+  "sections": [
+    {
+      "code": "A",
+      "title": "How the information works"
+    },
+    {
+      "code": "B",
+      "title": "The main desserts (DESSERTS SPECS page)"
+    },
+    {
+      "code": "C",
+      "title": "Kids, gluten-free and delivery desserts"
+    },
+    {
+      "code": "D",
+      "title": "Batch and how-to sheets"
+    },
+    {
+      "code": "E",
+      "title": "Telling instruction from advice"
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "section": "A",
+      "type": "multiple_choice",
+      "marks": 2,
+      "question": "On the Triple Chocolate Brownie spec sheet one ingredient line reads 25g chocolate sauce (see batch). What does “(see batch)” tell you?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The sauce is bought in and there is no recipe for it"
+        },
+        {
+          "letter": "B",
+          "text": "A separate batch card exists for the chocolate sauce — it is made to that recipe"
+        },
+        {
+          "letter": "C",
+          "text": "The sauce has to be made in batches of 25 g"
+        },
+        {
+          "letter": "D",
+          "text": "Any chocolate sauce can be used"
+        }
+      ],
+      "statements": null
+    },
+    {
+      "n": 2,
+      "section": "A",
+      "type": "short_answer",
+      "marks": 2,
+      "question": "The Chocolate & Salted Caramel Tart sheet lists 10g GF Oaty crumble (see how to), but the document has no how-to sheet with that name. What do you do?",
+      "options": null,
+      "statements": null
+    },
+    {
+      "n": 3,
+      "section": "A",
+      "type": "short_answer",
+      "marks": 2,
+      "question": "A guest tells you they have a nut allergy and asks whether the Lemon Meringue Pie is safe. The Allergen Checker has no published entry for this dessert. What is the right thing to do?",
+      "options": null,
+      "statements": null
+    },
+    {
+      "n": 4,
+      "section": "A",
+      "type": "short_answer",
+      "marks": 2,
+      "question": "Five desserts on the DESSERTS SPECS page have no official allergen information. Name any three of them.",
+      "options": null,
+      "statements": null
+    },
+    {
+      "n": 5,
+      "section": "A",
+      "type": "multiple_choice",
+      "marks": 2,
+      "question": "Which of these does NO spec sheet in the document state?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The crockery each dessert is served on"
+        },
+        {
+          "letter": "B",
+          "text": "The quantities of the ingredients"
+        },
+        {
+          "letter": "C",
+          "text": "The serving temperature"
+        },
+        {
+          "letter": "D",
+          "text": "The garnish for each dessert"
+        }
+      ],
+      "statements": null
+    },
+    {
+      "n": 6,
+      "section": "B",
+      "type": "short_answer",
+      "marks": 2,
+      "question": "Triple Chocolate Brownie: for how long is the brownie microwaved, and what is poured around it?",
+      "options": null,
+      "statements": null
+    },
+    {
+      "n": 7,
+      "section": "B",
+      "type": "short_answer",
+      "marks": 2,
+      "question": "Biscoff Sticky Toffee & honeycomb: write the five step-by-step captions in the right order (you may shorten the wording).",
+      "options": null,
+      "statements": null
+    },
+    {
+      "n": 8,
+      "section": "B",
+      "type": "multiple_choice",
+      "marks": 2,
+      "question": "Cream Tea Scone: at what temperature, and for how long, are the scones warmed?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "180°C for 3–4 minutes"
+        },
+        {
+          "letter": "B",
+          "text": "200°C for 4 minutes"
+        },
+        {
+          "letter": "C",
+          "text": "In the microwave for 40 seconds"
+        },
+        {
+          "letter": "D",
+          "text": "No temperature is printed on the sheet"
+        }
+      ],
+      "statements": null
+    },
+    {
+      "n": 9,
+      "section": "B",
+      "type": "short_answer",
+      "marks": 2,
+      "question": "Tiramisu Pot: what two toppings go on top, and what does the method say to do with them?",
+      "options": null,
+      "statements": null
+    },
+    {
+      "n": 10,
+      "section": "B",
+      "type": "short_answer",
+      "marks": 2,
+      "question": "Trio of mini desserts: which three desserts make up the trio, and how many shot glasses does it use?",
+      "options": null,
+      "statements": null
+    },
+    {
+      "n": 11,
+      "section": "B",
+      "type": "short_answer",
+      "marks": 2,
+      "question": "Doughnut Tower Sharer: how many mini doughnuts does it use, and where does the sparkler go?",
+      "options": null,
+      "statements": null
+    },
+    {
+      "n": 12,
+      "section": "B",
+      "type": "multiple_choice",
+      "marks": 2,
+      "question": "Which three desserts have a sparkler printed on their spec sheet?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Birthday Pancakes, Doughnut Tower Sharer, Celebration Brownie"
+        },
+        {
+          "letter": "B",
+          "text": "Triple Chocolate Brownie, Birthday Pancakes, Cream Tea Scone"
+        },
+        {
+          "letter": "C",
+          "text": "Doughnut Tower Sharer, Mini LMP Pot, Tiramisu Pot"
+        },
+        {
+          "letter": "D",
+          "text": "Celebration Brownie, Kids Sundae, Mince pie & butterscotch"
+        }
+      ],
+      "statements": null
+    },
+    {
+      "n": 13,
+      "section": "C",
+      "type": "short_answer",
+      "marks": 2,
+      "question": "Kids Mini Doughnuts: what does the sheet say about heating them, and is an oven temperature printed?",
+      "options": null,
+      "statements": null
+    },
+    {
+      "n": 14,
+      "section": "C",
+      "type": "short_answer",
+      "marks": 2,
+      "question": "Kids Sundae: the sheet says “Topped with either:”. List the ingredient lines of each of the two options.",
+      "options": null,
+      "statements": null
+    },
+    {
+      "n": 15,
+      "section": "C",
+      "type": "multiple_choice",
+      "marks": 2,
+      "question": "Which desserts have an Allergy Skewer printed on their spec sheet?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "GF Kids Sundae, GF Kids Ice Cream (1 / 2 scoop), GF Bill's Ice Creams & Sorbet"
+        },
+        {
+          "letter": "B",
+          "text": "Kids Sundae, Kids Brownie, Kids Ice Cream"
+        },
+        {
+          "letter": "C",
+          "text": "Every dessert on the kids menus"
+        },
+        {
+          "letter": "D",
+          "text": "No dessert"
+        }
+      ],
+      "statements": null
+    },
+    {
+      "n": 16,
+      "section": "C",
+      "type": "short_answer",
+      "marks": 2,
+      "question": "Cinnamon Doughnuts (Deliveroo): what packaging is listed on the sheet, and how are the sauces sent?",
+      "options": null,
+      "statements": null
+    },
+    {
+      "n": 17,
+      "section": "C",
+      "type": "true_false",
+      "marks": 2,
+      "question": "True or false? Tick one box for each statement.",
+      "options": null,
+      "statements": [
+        {
+          "n": 1,
+          "statement": "Kids Ice Cream is served with 1 or 2 scoops of ice cream and a wafer."
+        },
+        {
+          "n": 2,
+          "statement": "The Ice Lolly is made in the kitchen."
+        },
+        {
+          "n": 3,
+          "statement": "Kids Brownie uses half a brownie."
+        },
+        {
+          "n": 4,
+          "statement": "Kids Mini Doughnuts is a portion of six doughnuts."
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "section": "D",
+      "type": "short_answer",
+      "marks": 2,
+      "question": "Chocolate Sauce batch (COMP-009): list the ingredients and the four steps, in order.",
+      "options": null,
+      "statements": null
+    },
+    {
+      "n": 19,
+      "section": "D",
+      "type": "true_false",
+      "marks": 2,
+      "question": "True or false? Tick one box for each statement.",
+      "options": null,
+      "statements": [
+        {
+          "n": 1,
+          "statement": "The pancake batch must be whisked by hand."
+        },
+        {
+          "n": 2,
+          "statement": "For Italian Meringue the sugar syrup goes onto the egg whites when it reaches 117°C."
+        },
+        {
+          "n": 3,
+          "statement": "Freeze Pancakes: the pancakes may be stored three layers deep in a gastro."
+        },
+        {
+          "n": 4,
+          "statement": "Cinnamon Sugar is stored in an airtight container for service."
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "section": "E",
+      "type": "multiple_choice",
+      "marks": 2,
+      "question": "In the training manual, which text is official Bill's instruction?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The “🟨 Training note” lists of common mistakes and tips"
+        },
+        {
+          "letter": "B",
+          "text": "The text marked “🟦 Official — copied from the spec sheet”"
+        },
+        {
+          "letter": "C",
+          "text": "The 👁 description of the photo on the spec sheet"
+        },
+        {
+          "letter": "D",
+          "text": "The lines marked “Finding of this database”"
+        }
+      ],
+      "statements": null
+    }
+  ]
+}

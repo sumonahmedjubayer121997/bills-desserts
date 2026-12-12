@@ -1,0 +1,66 @@
+/* ==========================================================================
+   Bill's Desserts — Design Tokens
+   Fixed, closed token set: warm binder paper & calibrated dim-pass palette.
+   ========================================================================== */
+
+:root {
+  /* Light binder paper palette (default) */
+  --paper: #F6F2EA;
+  --surface: #FFFDF9;
+  --ink: #1F1D1A;
+  --muted: #6B655C;
+  --rule: #DDD5C8;
+  --accent: #A8481F;
+  --allergen: #A3161A;
+  --sheet-red: #A3161A;
+  --caution-bg: #FBEFD9;
+  --caution-ink: #6A3A00;
+  --diet: #2F6B3A;
+
+  /* Typography */
+  --font-serif: Charter, "Iowan Old Style", "Source Serif 4", Georgia, serif;
+  --font-sans: -apple-system, "Segoe UI", Inter, Roboto, sans-serif;
+
+  --text-xs: 0.75rem;     /* 12px — table column headings only */
+  --text-sm: 0.8125rem;   /* 13px */
+  --text-meta: 0.9375rem; /* 15px */
+  --text-body: 1.0625rem; /* 17px */
+  --text-lg: 1.25rem;     /* 20px */
+  --text-xl: 1.625rem;    /* 26px */
+  --text-2xl: 2rem;       /* 32px */
+  --text-3xl: 2.5rem;     /* 40px — desktop page titles */
+
+  /* 4px base spacing scale */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-12: 48px;
+
+  /* Geometry & elevation */
+  --radius-control: 4px;
+  --tap-min: 44px;
+  --measure: 68ch;
+  --drawer-width: 560px;
+  --drawer-shadow: 0 0 0 1px var(--rule), -12px 0 32px rgba(0, 0, 0, 0.12);
+  --scrim: rgba(0, 0, 0, 0.4);
+}
+
+/* Calibrated low-light evening pass palette (same semantic tokens, AAA contrast) */
+:root[data-theme="dim"] {
+  --paper: #171614;
+  --surface: #211F1C;
+  --ink: #EFECE6;
+  --muted: #A69F95;
+  --rule: #33302B;
+  --accent: #DF7A4E;
+  --allergen: #A3161A;
+  --sheet-red: #F28B8E;
+  --caution-bg: #362611;
+  --caution-ink: #F5CFA0;
+  --diet: #68B876;
+  --drawer-shadow: 0 0 0 1px var(--rule), -12px 0 32px rgba(0, 0, 0, 0.5);
+  --scrim: rgba(0, 0, 0, 0.65);
+}
