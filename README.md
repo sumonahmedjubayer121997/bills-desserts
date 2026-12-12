@@ -22,8 +22,8 @@ Open `http://localhost:8765/`.
 ## Deploy to Firebase Hosting (`billsdesserts.web.app`)
 
 ```bash
-firebase login --reauth
+npx -y firebase-tools@latest login --reauth
 # First-time only if project/site does not exist yet:
-# firebase projects:create billsdesserts
-firebase deploy --only hosting
+# npx -y firebase-tools@latest projects:create billsdesserts --display-name "Bills Desserts" --non-interactive
+npx -y firebase-tools@latest deploy --only hosting --project billsdesserts --non-interactive
 ```
